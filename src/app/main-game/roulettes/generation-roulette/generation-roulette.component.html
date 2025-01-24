@@ -4,9 +4,9 @@
             (selectedItemEvent)="onItemSelected($event)">
 </app-wheel>
 
-<ng-template #content let-modal>
+<ng-template #trainerGenderModal let-modal>
 	<div class="modal-body">
-        <h1>Welcome to {{ selectedItem?.region }}</h1>
+        <h1>Welcome to {{ selectedItem?.region }}!</h1>
         <p>Are you a boy or a girl?</p>
         <div class="trainer-gender">
             <a  (click)="selectTrainerGender('male')">
