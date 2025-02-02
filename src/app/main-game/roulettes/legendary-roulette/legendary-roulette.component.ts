@@ -1,8 +1,8 @@
 import { Component, EventEmitter, Input, Output } from '@angular/core';
 import { WheelComponent } from "../../../wheel/wheel.component";
-import { legendaryByGeneration } from '../../../game-data/legendaries-by-generation';
 import { GenerationItem } from '../../../interfaces/generation-item';
 import { PokemonItem } from '../../../interfaces/pokemon-item';
+import { legendaryByGeneration } from './legendaries-by-generation';
 
 @Component({
   selector: 'app-legendary-roulette',
