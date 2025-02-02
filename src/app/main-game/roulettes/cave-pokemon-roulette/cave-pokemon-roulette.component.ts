@@ -1,7 +1,10 @@
-import { Component, EventEmitter, Input, Output } from '@angular/core';
+import { Component, EventEmitter, Input, OnDestroy, OnInit, Output } from '@angular/core';
 import { WheelComponent } from "../../../wheel/wheel.component";
 import { GenerationItem } from '../../../interfaces/generation-item';
 import { PokemonItem } from '../../../interfaces/pokemon-item';
+import { cavePokemonByGeneration } from './cave-pokemon-by-generation';
+import { GenerationService } from '../../../services/generation-service/generation.service';
+import { Subscription } from 'rxjs';
 
 @Component({
   selector: 'app-cave-pokemon-roulette',
@@ -9,9 +12,29 @@ import { PokemonItem } from '../../../interfaces/pokemon-item';
   templateUrl: './cave-pokemon-roulette.component.html',
   styleUrl: './cave-pokemon-roulette.component.css'
 })
-export class CavePokemonRouletteComponent {
+export class CavePokemonRouletteComponent implements OnInit, OnDestroy {
+
+
+  constructor(private generationService: GenerationService) {
+  }
+
+  cavePokemonByGeneration = cavePokemonByGeneration;
+
   @Input() generation!: GenerationItem;
   @Output() selectedPokemonEvent = new EventEmitter<PokemonItem>();
+  private generationSubscription: Subscription | null = null;
+
+  ngOnInit(): void {
+    this.generationSubscription = this.generationService.getGeneration().subscribe(gen => {
+      this.generation = gen;
+    });
+  }
+
+  ngOnDestroy(): void {
+    if (this.generationSubscription) {
+      this.generationSubscription.unsubscribe();
+    }
+  }
 
   onItemSelected(index: number): void {
     const pokemon = this.getFromGeneration();
@@ -20,7 +43,6 @@ export class CavePokemonRouletteComponent {
   }
 
   getFromGeneration(): PokemonItem[] {
-    return [];
-    // return this.cavePokemonByGeneration[this.generation.id];
+    return this.cavePokemonByGeneration[this.generation.id];
   }
 }
