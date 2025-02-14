@@ -1,7 +1,7 @@
 import { AfterViewInit, Component, ElementRef, OnDestroy, OnInit, ViewChild } from '@angular/core';
 import { GenerationService } from '../../services/generation-service/generation.service';
 import { TrainerService } from '../../services/trainer-service/trainer.service';
-import { Observable, Subscription } from 'rxjs';
+import { Subscription } from 'rxjs';
 import { GenerationItem } from '../../interfaces/generation-item';
 import { DarkModeService } from '../../services/dark-mode-service/dark-mode.service';
 import { PokemonItem } from '../../interfaces/pokemon-item';
