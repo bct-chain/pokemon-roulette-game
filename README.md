@@ -52,6 +52,8 @@ ng deploy --base-href=/pokemon-roulette/
 
 ---
 
+## Author: MrRust
+
 ## Contact & Support
 
 For inquiries or development support, feel free to reach out via [Telegram](https://t.me/soljesty).
