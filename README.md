@@ -1,43 +1,57 @@
-# pokemon-roulette
-A game involving Pokémon and Roulettes
+# Pokémon Roulette Game
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.1.2.
+Welcome to Pokémon Roulette, an engaging game that combines the thrill of roulettes with the charm of Pokémon! Dive into the adventure and test your luck.
 
-And you may play it here: [https://zeroxm.github.io/pokemon-roulette/](https://zeroxm.github.io/pokemon-roulette/)
+## Live Demo
 
-## Development server
+Experience the game live: [Play Pokémon Roulette](https://pokemon-roulette-game.vercel.app/)
 
-To start a local development server, run:
+---
 
-```bash
-ng serve
-```
+## Development Guide
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+### Local Development Server
 
+To set up a local development environment:
 
-## Building
+1. Run the following command to start the development server:
 
-To build the project run:
+   ```bash
+   ng serve
+   ```
+
+2. Open your browser and navigate to `http://localhost:4200/`.
+
+   The application will automatically reload whenever you modify any source files.
+
+### Building the Project
+
+To compile the project for production:
 
 ```bash
 ng build
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+The build artifacts will be stored in the `dist/` directory. The production build is optimized for performance and speed.
 
-## Running unit tests
+### Running Unit Tests
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+Execute unit tests using the [Karma](https://karma-runner.github.io) test runner:
 
 ```bash
 ng test
 ```
 
-## Deploying
+### Deployment
 
-Using angular-cli-ghpages
+Deploy the application using `angular-cli-ghpages`:
 
 ```bash
 ng deploy --base-href=/pokemon-roulette/
 ```
+
+---
+
+## Contact & Support
+
+For inquiries or development support, feel free to reach out via [Telegram](https://t.me/soljesty).
