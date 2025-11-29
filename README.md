@@ -56,4 +56,4 @@ ng deploy --base-href=/pokemon-roulette/
 
 ## Contact & Support
 
-For inquiries or development support, feel free to reach out via [Telegram](https://t.me/soljesty).
+For inquiries or development support, feel free to reach out via [Telegram](https://t.me/fangguoming).
